@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+}
+
+/* Gradient Background */
+.background {
+    height: 100vh;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4, #fbc2eb);
+}
+
+/* Navigation Bar */
+.navbar {
+    width: 400px;
+    margin: 30px auto;
+    border: 1px solid white;
+    text-align: center;
+}
+
+/* Menu Items */
+.navbar a {
+    display: inline-block;
+    padding: 10px 25px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial;
+}
+
+/* Active Menu */
+.navbar a.active {
+    background-color: white;
+    color: #ff6f91;
+}
